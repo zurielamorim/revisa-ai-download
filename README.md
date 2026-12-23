@@ -13,7 +13,8 @@ Clique na palavra sublinhada para ver a sugestão e aplicá-la com um clique.
 
 Quer revisar um trecho inteiro? **Selecione o texto** (ou aperte **Ctrl + A**) e use a barrinha
 que aparece: **Corrigir** arruma ortografia e gramática sem mudar suas palavras; **Melhorar**
-reescreve para ficar mais natural. Veja [Corrigir ou melhorar um trecho inteiro](#corrigir-ou-melhorar-um-trecho-inteiro).
+reescreve para ficar mais natural; **Tom** deixa a mensagem mais amigável, espontânea ou
+formal. Veja [Corrigir ou melhorar um trecho inteiro](#corrigir-ou-melhorar-um-trecho-inteiro).
 
 ---
 
@@ -152,10 +153,14 @@ confira na própria página do Google.
 
 1. Selecione o texto que quer revisar (mais de uma palavra): arraste o mouse por cima ou
    aperte **Ctrl + A** (**Cmd + A** no Mac) para selecionar tudo.
-2. Aparece uma barrinha logo abaixo da seleção com dois botões:
+2. Aparece uma barrinha logo abaixo da seleção com estes botões:
    - **Corrigir**: arruma só ortografia, acentos, gramática e pontuação, sem mudar suas
      palavras;
    - **Melhorar**: reescreve o trecho para ficar mais natural, mantendo o sentido e o tom.
+   - **Tom**: reescreve a mensagem mudando o jeito de falar, sem mudar o sentido:
+     **Amigável** (gentil e próximo), **Espontâneo** (leve, como numa conversa) ou **Formal**
+     (profissional). Na prévia dá para trocar de tom antes de aplicar; cada troca é uma nova
+     chamada à IA.
 3. A extensão mostra o texto novo como prévia. Clique em **Aplicar** para trocar ou em
    **Cancelar** para deixar como está. **Esc** fecha a barra. **Ctrl + Z** desfaz depois de
    aplicar.
